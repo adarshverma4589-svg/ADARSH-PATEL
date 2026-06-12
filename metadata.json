@@ -1,0 +1,6 @@
+{
+  "name": "Zoya AI",
+  "description": "Sassy, witty, and playful real-time voice assistant Zoya. Speak directly to her with zero-latency responses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
